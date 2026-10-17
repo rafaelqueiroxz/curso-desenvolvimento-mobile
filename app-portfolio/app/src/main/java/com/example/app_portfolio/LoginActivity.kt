@@ -20,20 +20,20 @@ class LoginActivity : AppCompatActivity() {
     private lateinit var etEmail: EditText
     private lateinit var etSenha: EditText
     private lateinit var btnEntrar: Button
-    private lateinit var btnSair: Button
     private lateinit var btnBiometria: Button
     private val tipoAutenticacao = BIOMETRIC_STRONG
 
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+
         enableEdgeToEdge()
+
         setContentView(R.layout.activity_login)
 
         etEmail = findViewById<EditText>(R.id.etEmail)
         etSenha = findViewById<EditText>(R.id.etSenha)
         btnEntrar = findViewById<Button>(R.id.btnEntrar)
-        btnSair = findViewById<Button>(R.id.btnSair)
         btnBiometria = findViewById<Button>(R.id.btnBiometria)
 
 
@@ -56,20 +56,11 @@ class LoginActivity : AppCompatActivity() {
 
         }
 
-        btnSair.setOnClickListener {
-            finishAndRemoveTask()
-        }
-
         btnBiometria.setOnClickListener {
             verificarDisponibilidadeEAutenticar()
         }
 
 
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
-            val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
-            insets
-        }
 
     }
 

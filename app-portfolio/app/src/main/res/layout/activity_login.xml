@@ -6,264 +6,120 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#FFFFFF"
-    android:backgroundTint="#FFFFFF"
     tools:context=".LoginActivity">
 
-    <androidx.cardview.widget.CardView
-        android:id="@+id/cvLoginGroup"
-        android:layout_width="365dp"
-        android:layout_height="292dp"
-        android:layout_marginStart="23dp"
-        android:layout_marginTop="19dp"
-        android:layout_marginEnd="23dp"
-        app:cardCornerRadius="25dp"
-        app:cardElevation="4dp"
+    <ImageView
+        android:id="@+id/quinaDireita"
+        android:layout_width="130dp"
+        android:layout_height="180dp"
+        android:layout_marginTop="0dp"
+        android:layout_marginEnd="0dp"
+        android:scaleType="fitXY"
+        android:contentDescription="@null"
         app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/quina_direita_login" />
+
+    <ImageView
+        android:id="@+id/quinaEsquerda"
+        android:layout_width="150dp"
+        android:layout_height="140dp"
+        android:layout_marginStart="0dp"
+        android:layout_marginBottom="0dp"
+        android:scaleType="fitXY"
+        android:contentDescription="@null"
+        app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/etSubtitulo">
-
-        <androidx.constraintlayout.widget.ConstraintLayout
-            android:layout_width="match_parent"
-            android:layout_height="match_parent">
-
-            <androidx.cardview.widget.CardView
-                android:id="@+id/cvEmail"
-                android:layout_width="317dp"
-                android:layout_height="55dp"
-                android:layout_marginStart="24dp"
-                android:layout_marginTop="27dp"
-                android:layout_marginEnd="24dp"
-                app:cardBackgroundColor="#F4F4F4"
-                app:cardCornerRadius="12dp"
-                app:layout_constraintEnd_toEndOf="parent"
-                app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toTopOf="parent">
-
-                <androidx.constraintlayout.widget.ConstraintLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="match_parent">
-
-                    <ImageView
-                        android:id="@+id/imgEmail"
-                        android:layout_width="25dp"
-                        android:layout_height="25dp"
-                        android:layout_marginStart="16dp"
-                        android:layout_marginTop="15dp"
-                        android:layout_marginBottom="15dp"
-                        app:layout_constraintBottom_toBottomOf="parent"
-                        app:layout_constraintStart_toStartOf="parent"
-                        app:layout_constraintTop_toTopOf="parent"
-                        app:srcCompat="@drawable/email_icon" />
-
-                    <EditText
-                        android:id="@+id/etEmail"
-                        android:layout_width="248dp"
-                        android:layout_height="45dp"
-                        android:layout_marginTop="5dp"
-                        android:layout_marginEnd="16dp"
-                        android:layout_marginBottom="5dp"
-                        android:backgroundTint="#F2F2F2"
-                        android:ems="10"
-                        android:hint="Digite seu email"
-                        android:inputType="textEmailAddress"
-                        app:layout_constraintBottom_toBottomOf="parent"
-                        app:layout_constraintEnd_toEndOf="parent"
-                        app:layout_constraintTop_toTopOf="parent" />
-                </androidx.constraintlayout.widget.ConstraintLayout>
-            </androidx.cardview.widget.CardView>
-
-            <androidx.cardview.widget.CardView
-                android:id="@+id/cvSenha"
-                android:layout_width="317dp"
-                android:layout_height="55dp"
-                android:layout_marginStart="24dp"
-                android:layout_marginTop="27dp"
-                android:layout_marginEnd="24dp"
-                app:cardBackgroundColor="#F4F4F4"
-                app:cardCornerRadius="12dp"
-                app:layout_constraintEnd_toEndOf="parent"
-                app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toBottomOf="@+id/cvEmail">
-
-                <androidx.constraintlayout.widget.ConstraintLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="match_parent">
-
-                    <ImageView
-                        android:id="@+id/imgSenha"
-                        android:layout_width="25dp"
-                        android:layout_height="25dp"
-                        android:layout_marginStart="16dp"
-                        android:layout_marginTop="15dp"
-                        android:layout_marginBottom="15dp"
-                        app:layout_constraintBottom_toBottomOf="parent"
-                        app:layout_constraintStart_toStartOf="parent"
-                        app:layout_constraintTop_toTopOf="parent"
-                        app:srcCompat="@drawable/cadeado_icon" />
-
-                    <EditText
-                        android:id="@+id/etSenha"
-                        android:layout_width="248dp"
-                        android:layout_height="45dp"
-                        android:layout_marginTop="5dp"
-                        android:layout_marginEnd="16dp"
-                        android:layout_marginBottom="5dp"
-                        android:backgroundTint="#F2F2F2"
-                        android:ems="10"
-                        android:hint="Digite sua senha"
-                        android:inputType="textPassword"
-                        app:layout_constraintBottom_toBottomOf="parent"
-                        app:layout_constraintEnd_toEndOf="parent"
-                        app:layout_constraintTop_toTopOf="parent" />
-                </androidx.constraintlayout.widget.ConstraintLayout>
-            </androidx.cardview.widget.CardView>
-
-            <CheckBox
-                android:id="@+id/cbLembrarAcesso"
-                android:layout_width="166dp"
-                android:layout_height="18dp"
-                android:layout_marginStart="23dp"
-                android:layout_marginTop="25dp"
-                android:buttonTint="#AC0F0A"
-                android:checked="false"
-                android:fontFamily="@font/poppins"
-                android:text="Lembrar meu acesso"
-                android:textColorLink="#AD0F0A"
-                android:textSize="12sp"
-                app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toBottomOf="@+id/cvSenha" />
-
-            <TextView
-                android:id="@+id/tvEsqueceuSenha"
-                android:layout_width="119dp"
-                android:layout_height="16dp"
-                android:layout_marginTop="25dp"
-                android:layout_marginEnd="23dp"
-                android:backgroundTint="#AD0F0A"
-                android:fontFamily="@font/poppins"
-                android:text="Esqueceu a senha?"
-                android:textColor="#AD0F0A"
-                android:textSize="12sp"
-                app:layout_constraintEnd_toEndOf="parent"
-                app:layout_constraintTop_toBottomOf="@+id/cvSenha" />
-
-            <Button
-                android:id="@+id/btnEntrar"
-                android:layout_width="319dp"
-                android:layout_height="48dp"
-                android:layout_marginStart="23dp"
-                android:layout_marginTop="17dp"
-                android:layout_marginEnd="23dp"
-                android:layout_marginBottom="17dp"
-                android:backgroundTint="#AD0F0A"
-                android:fontFamily="sans-serif-medium"
-                android:text="Entrar ➔"
-                android:textColor="#FFFFFF"
-                app:cornerRadius="10dp"
-                app:layout_constraintBottom_toBottomOf="parent"
-                app:layout_constraintEnd_toEndOf="parent"
-                app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toBottomOf="@+id/cbLembrarAcesso" />
-        </androidx.constraintlayout.widget.ConstraintLayout>
-    </androidx.cardview.widget.CardView>
+        app:srcCompat="@drawable/quina_esquerda_login" />
 
     <ImageView
         android:id="@+id/imgFatec"
-        android:layout_width="130dp"
-        android:layout_height="80dp"
-        android:layout_marginStart="66dp"
-        android:layout_marginTop="110dp"
-        android:layout_marginEnd="28dp"
-        app:layout_constraintEnd_toStartOf="@+id/imgCPS"
-        app:layout_constraintStart_toStartOf="parent"
+        android:layout_width="95dp"
+        android:layout_height="60dp"
+        android:layout_marginBottom="36dp"
+        android:contentDescription="@string/course_text_description"
+        app:layout_constraintBottom_toTopOf="@+id/etTitulo"
+        app:layout_constraintStart_toStartOf="@+id/cvLoginGroup"
         app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed"
         app:srcCompat="@drawable/logo_fatec_santana" />
 
     <ImageView
         android:id="@+id/imgCPS"
-        android:layout_width="121dp"
-        android:layout_height="79dp"
-        android:layout_marginTop="110dp"
-        android:layout_marginEnd="66dp"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
+        android:layout_width="85dp"
+        android:layout_height="58dp"
+        android:layout_marginStart="16dp"
+        android:contentDescription="@string/course_text_description"
+        app:layout_constraintBottom_toBottomOf="@+id/imgFatec"
+        app:layout_constraintStart_toEndOf="@+id/imgFatec"
+        app:layout_constraintTop_toTopOf="@+id/imgFatec"
         app:srcCompat="@drawable/logo_cps" />
-
-    <ImageView
-        android:id="@+id/quinaDireita"
-        android:layout_width="105dp"
-        android:layout_height="157dp"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        app:srcCompat="@drawable/quina_direita_login"
-
-        android:layout_marginTop="0dp"
-        android:layout_marginEnd="0dp"/>
-
-    <ImageView
-        android:id="@+id/quinaEsquerda"
-        android:layout_width="132dp"
-        android:layout_height="120dp"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:srcCompat="@drawable/quina_esquerda_login"
-
-        android:layout_marginBottom="0dp"
-        android:layout_marginStart="0dp"/>
-
-    <com.google.android.material.button.MaterialButton
-        android:id="@+id/btnBiometria"
-        android:layout_width="365dp"
-        android:layout_height="49dp"
-        android:layout_marginTop="16dp"
-        android:text="Entrar com Biometria"
-        app:backgroundTint="#283337"
-        app:cornerRadius="10dp"
-        app:icon="@drawable/icon_biometria"
-        app:iconGravity="textStart"
-        app:iconPadding="8dp"
-        app:iconSize="24dp"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/etOu"
-        tools:ignore="MissingConstraints" />
 
     <TextView
         android:id="@+id/etTitulo"
-        android:layout_width="127dp"
-        android:layout_height="28dp"
-        android:layout_marginStart="37dp"
-        android:layout_marginTop="40dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
         android:fontFamily="@font/poppins_bold"
-        android:text="Bem Vindo!"
-        android:textColorHint="#283337"
+        android:text="@string/welcome_title"
+        android:textColor="#283337"
         android:textSize="20sp"
         android:textStyle="bold"
-        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/etSubtitulo"
+        app:layout_constraintStart_toStartOf="@+id/cvLoginGroup"
         app:layout_constraintTop_toBottomOf="@+id/imgFatec" />
 
     <TextView
         android:id="@+id/etSubtitulo"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginStart="37dp"
+        android:layout_marginTop="6dp"
         android:fontFamily="@font/poppins"
-        android:text="Faça o login para continuar"
-        app:layout_constraintStart_toStartOf="parent"
+        android:text="@string/login_subtitle"
+        android:textColor="#666666"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toTopOf="@+id/cvLoginGroup"
+        app:layout_constraintStart_toStartOf="@+id/cvLoginGroup"
         app:layout_constraintTop_toBottomOf="@+id/etTitulo" />
 
+    <com.example.app_portfolio.components.LoginGroupCardView
+        android:id="@+id/cvLoginGroup"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        app:layout_constraintBottom_toTopOf="@+id/textView2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/etSubtitulo" />
+
     <TextView
-        android:id="@+id/etOu"
-        android:layout_width="367dp"
-        android:layout_height="20dp"
-        android:layout_marginStart="22dp"
+        android:id="@+id/textView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
         android:layout_marginTop="16dp"
-        android:layout_marginEnd="22dp"
-        android:text="ou"
-        android:textAlignment="center"
+        android:fontFamily="@font/poppins"
+        android:text="@string/or_text"
+        android:textColor="#666666"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toTopOf="@+id/btnBiometria"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/cvLoginGroup" />
 
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnBiometria"
+        android:layout_width="300dp"
+        android:layout_height="46dp"
+        android:layout_marginTop="12dp"
+        android:text="@string/biometric_login"
+        app:backgroundTint="#283337"
+        app:cornerRadius="10dp"
+        app:icon="@drawable/icon_biometria"
+        app:iconGravity="textStart"
+        app:iconPadding="8dp"
+        app:iconSize="20dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView2" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="cardIcon" format="reference" />
+    <attr name="cardTitle" format="string" />
+    <attr name="cardSubtitle" format="string" />
+    <attr name="cardIconBackgroundColor" format="color" />
+    <attr name="cardHint" format="string" />
+    <attr name="cardInputType" format="string" />
+
+    <declare-styleable name="ExerciseCardView">
+        <attr name="cardTitle" />
+        <attr name="cardSubtitle" />
+        <attr name="cardIcon" />
+        <attr name="cardIconBackgroundColor" />
+    </declare-styleable>
+
+    <declare-styleable name="LoginInputCardView">
+        <attr name="cardIcon" />
+        <attr name="cardHint" />
+        <attr name="cardInputType" />
+    </declare-styleable>
+</resources>

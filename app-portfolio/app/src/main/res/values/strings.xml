@@ -1,3 +1,20 @@
 <resources>
     <string name="app_name">app-portfolio</string>
+    <string name="exercicios_realizados">Exercícios realizados durante o curso</string>
+    <string name="calcular_area_retangulo">Calcular área do retângulo</string>
+    <string name="trabalhe_base_altura">Trabalhe com base e altura</string>
+    <string name="mascot_description">Mascote</string>
+    <string name="course_text_description">Texto do curso</string>
+    <string name="ruler_icon_description">Ícone régua</string>
+    <string name="arrow_icon_description">Ícone seta</string>
+    <string name="input_icon_description">Ícone de entrada</string>
+    <string name="email_hint">Digite seu email</string>
+    <string name="password_hint">Digite sua senha</string>
+    <string name="welcome_title">Bem Vindo!</string>
+    <string name="login_subtitle">Faça o login para continuar</string>
+    <string name="biometric_login">Entrar com Biometria</string>
+    <string name="remember_access">Lembrar meu acesso</string>
+    <string name="forgot_password">Esqueceu a senha?</string>
+    <string name="login_button">Entrar ➔</string>
+    <string name="or_text">ou</string>
 </resources>
